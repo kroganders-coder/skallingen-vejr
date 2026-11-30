@@ -1,7 +1,7 @@
 # 🌊 RAVPROGNOSE – SKALLINGEN
 
 **Rapportversion:** 1.2  
-**Opdateret:** 30/11/2026 kl. 19:48  
+**Opdateret:** 30/11/2026 kl. 21:12  
 **Jagtvindue:** 18:00–02:00
 
 ## 📊 1. PROGNOSE
@@ -32,7 +32,7 @@
 
 | Parameter | Seneste 72 timer | Næste 48 timer | Vurdering |
 |---|---|---|---|
-| Vind | S, 4.3–13.9 m/s | S, 2.7–9.0 m/s | [[AI_VEJR_VIND]] |
-| Bølger | 0.6–2.3 m | 1.8–2.6 m | [[AI_VEJR_BOELGER]] |
-| Strøm | nordgående, middel +0.10 m/s | nordgående, middel +0.09 m/s | [[AI_VEJR_STROEM]] |
-| NW-påvirkning | middel 0.00, max 0.00 | middel 0.00, max 0.00 | [[AI_VEJR_NW]] |
+| Vind | S, 4.3–13.9 m/s | SV, 2.7–9.0 m/s | [[AI_VEJR_VIND]] |
+| Bølger | 0.7–2.3 m | 1.6–2.6 m | [[AI_VEJR_BOELGER]] |
+| Strøm | nordgående, middel +0.11 m/s | nordgående, middel +0.09 m/s | [[AI_VEJR_STROEM]] |
+| NW-påvirkning | middel 0.00, max 0.00 | middel 0.00, max 0.01 | [[AI_VEJR_NW]] |
