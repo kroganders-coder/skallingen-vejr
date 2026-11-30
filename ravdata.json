@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-11-30T18:48:19.654084Z",
-  "generated_at_local": "2026-11-30T19:48:19.652738+01:00",
+  "generated_at_utc": "2026-11-30T20:12:10.885406Z",
+  "generated_at_local": "2026-11-30T21:12:10.884688+01:00",
   "status": {
     "complete": true,
     "downloads": {
@@ -575,30 +575,30 @@
     }
   ],
   "weather_course": {
-    "anchor_utc": "2026-11-30T18:00:00Z",
+    "anchor_utc": "2026-11-30T20:00:00Z",
     "rows": [
       {
         "parameter": "Vind",
         "recent_72h": "S, 4.3–13.9 m/s",
-        "next_48h": "S, 2.7–9.0 m/s",
+        "next_48h": "SV, 2.7–9.0 m/s",
         "assessment": "[[AI_VEJR_VIND]]"
       },
       {
         "parameter": "Bølger",
-        "recent_72h": "0.6–2.3 m",
-        "next_48h": "1.8–2.6 m",
+        "recent_72h": "0.7–2.3 m",
+        "next_48h": "1.6–2.6 m",
         "assessment": "[[AI_VEJR_BOELGER]]"
       },
       {
         "parameter": "Strøm",
-        "recent_72h": "nordgående, middel +0.10 m/s",
+        "recent_72h": "nordgående, middel +0.11 m/s",
         "next_48h": "nordgående, middel +0.09 m/s",
         "assessment": "[[AI_VEJR_STROEM]]"
       },
       {
         "parameter": "NW-påvirkning",
         "recent_72h": "middel 0.00, max 0.00",
-        "next_48h": "middel 0.00, max 0.00",
+        "next_48h": "middel 0.00, max 0.01",
         "assessment": "[[AI_VEJR_NW]]"
       }
     ]
@@ -646,7 +646,7 @@
       "omit any mandatory section"
     ]
   },
-  "report_markdown_template": "# 🌊 RAVPROGNOSE – SKALLINGEN\n\n**Rapportversion:** 1.2  \n**Opdateret:** 30/11/2026 kl. 19:48  \n**Jagtvindue:** 18:00–02:00\n\n## 📊 1. PROGNOSE\n\n| Dato | Score / W32 / P32 | Anbefaling | Lavvande | Access | Kommentar |\n|---|---:|---|---:|:---:|---|\n| Man 30/11 | 52 / 52 / 52 | 🔴 Bliv hjemme | 23:45 | 🚗 | [[AI_KOMMENTAR_2026-11-30]] |\n| Tir 01/12 | 56 / 56 / 56 | 🔴 Bliv hjemme | 00:30 | 🚗 | [[AI_KOMMENTAR_2026-12-01]] |\n| Ons 02/12 | 62 / 62 / 62 | 🟡 Afvent | 01:45 | 🚗 | [[AI_KOMMENTAR_2026-12-02]] |\n| Tor 03/12 | 98 / 98 / 80 | 🟢 Kør | 02:00 | 🚗 | [[AI_KOMMENTAR_2026-12-03]] |\n| Fre 04/12 | 100 / 100 / 47 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-04]] |\n| Lør 05/12 | 100 / 100 / 66 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-05]] |\n| Søn 06/12 | 72 / 72 / 72 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-06]] |\n\n**Fast anbefalingsregel:** B50+A25 ≥70 = 🟢 Kør; 60–69,99 = 🟡 Afvent; <60 = 🔴 Bliv hjemme. W32 og P32 påvirker ikke anbefalingen.\n\n## 🏆 2. BEDSTE TIDSPUNKT\n\n**Bedste dag:** Fredag 04/12/2026  \n**B50+A25:** 100 point  \n**Anbefaling:** 🟢 KØR\n\n**Bedste tidsrum:** [[AI_BEDSTE_TIDSRUM]]\n\n**Begrundelse:** [[AI_BEDSTE_BEGRUNDELSE]]\n\n## 🌬️ 3. VEJRFORLØB\n\n| Parameter | Seneste 72 timer | Næste 48 timer | Vurdering |\n|---|---|---|---|\n| Vind | S, 4.3–13.9 m/s | S, 2.7–9.0 m/s | [[AI_VEJR_VIND]] |\n| Bølger | 0.6–2.3 m | 1.8–2.6 m | [[AI_VEJR_BOELGER]] |\n| Strøm | nordgående, middel +0.10 m/s | nordgående, middel +0.09 m/s | [[AI_VEJR_STROEM]] |\n| NW-påvirkning | middel 0.00, max 0.00 | middel 0.00, max 0.00 | [[AI_VEJR_NW]] |\n",
+  "report_markdown_template": "# 🌊 RAVPROGNOSE – SKALLINGEN\n\n**Rapportversion:** 1.2  \n**Opdateret:** 30/11/2026 kl. 21:12  \n**Jagtvindue:** 18:00–02:00\n\n## 📊 1. PROGNOSE\n\n| Dato | Score / W32 / P32 | Anbefaling | Lavvande | Access | Kommentar |\n|---|---:|---|---:|:---:|---|\n| Man 30/11 | 52 / 52 / 52 | 🔴 Bliv hjemme | 23:45 | 🚗 | [[AI_KOMMENTAR_2026-11-30]] |\n| Tir 01/12 | 56 / 56 / 56 | 🔴 Bliv hjemme | 00:30 | 🚗 | [[AI_KOMMENTAR_2026-12-01]] |\n| Ons 02/12 | 62 / 62 / 62 | 🟡 Afvent | 01:45 | 🚗 | [[AI_KOMMENTAR_2026-12-02]] |\n| Tor 03/12 | 98 / 98 / 80 | 🟢 Kør | 02:00 | 🚗 | [[AI_KOMMENTAR_2026-12-03]] |\n| Fre 04/12 | 100 / 100 / 47 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-04]] |\n| Lør 05/12 | 100 / 100 / 66 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-05]] |\n| Søn 06/12 | 72 / 72 / 72 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-06]] |\n\n**Fast anbefalingsregel:** B50+A25 ≥70 = 🟢 Kør; 60–69,99 = 🟡 Afvent; <60 = 🔴 Bliv hjemme. W32 og P32 påvirker ikke anbefalingen.\n\n## 🏆 2. BEDSTE TIDSPUNKT\n\n**Bedste dag:** Fredag 04/12/2026  \n**B50+A25:** 100 point  \n**Anbefaling:** 🟢 KØR\n\n**Bedste tidsrum:** [[AI_BEDSTE_TIDSRUM]]\n\n**Begrundelse:** [[AI_BEDSTE_BEGRUNDELSE]]\n\n## 🌬️ 3. VEJRFORLØB\n\n| Parameter | Seneste 72 timer | Næste 48 timer | Vurdering |\n|---|---|---|---|\n| Vind | S, 4.3–13.9 m/s | SV, 2.7–9.0 m/s | [[AI_VEJR_VIND]] |\n| Bølger | 0.7–2.3 m | 1.6–2.6 m | [[AI_VEJR_BOELGER]] |\n| Strøm | nordgående, middel +0.11 m/s | nordgående, middel +0.09 m/s | [[AI_VEJR_STROEM]] |\n| NW-påvirkning | middel 0.00, max 0.00 | middel 0.00, max 0.01 | [[AI_VEJR_NW]] |\n",
   "data": {
     "current": {
       "uo": [
