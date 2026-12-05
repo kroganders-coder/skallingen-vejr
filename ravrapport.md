@@ -1,26 +1,26 @@
 # 🌊 RAVPROGNOSE – SKALLINGEN
 
 **Rapportversion:** 1.2  
-**Opdateret:** 04/12/2026 kl. 21:04  
+**Opdateret:** 05/12/2026 kl. 10:36  
 **Jagtvindue:** 18:00–02:00
 
 ## 📊 1. PROGNOSE
 
 | Dato | Score / W32 / P32 | Anbefaling | Lavvande | Access | Kommentar |
 |---|---:|---|---:|:---:|---|
-| Fre 04/12 | 100 / 100 / 75 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-04]] |
 | Lør 05/12 | 100 / 100 / 88 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-05]] |
-| Søn 06/12 | 70 / 70 / 46 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-06]] |
-| Man 07/12 | 57 / 57 / 5 | 🔴 Bliv hjemme | 18:30 | 🚗 | [[AI_KOMMENTAR_2026-12-07]] |
-| Tir 08/12 | 28 / 20 / 6 | 🔴 Bliv hjemme | 19:15 | 🚗 | [[AI_KOMMENTAR_2026-12-08]] |
-| Ons 09/12 | 24 / 0 / 1 | 🔴 Bliv hjemme | 19:45 | 🚗 | [[AI_KOMMENTAR_2026-12-09]] |
-| Tor 10/12 | 18 / 0 / 5 | 🔴 Bliv hjemme | 20:15 | 🚗 | [[AI_KOMMENTAR_2026-12-10]] |
+| Søn 06/12 | 73 / 73 / 50 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-06]] |
+| Man 07/12 | 59 / 59 / 18 | 🔴 Bliv hjemme | 18:30 | 🚗 | [[AI_KOMMENTAR_2026-12-07]] |
+| Tir 08/12 | 31 / 23 / 11 | 🔴 Bliv hjemme | 19:15 | 🚗 | [[AI_KOMMENTAR_2026-12-08]] |
+| Ons 09/12 | 23 / 0 / 6 | 🔴 Bliv hjemme | 19:45 | 🚗 | [[AI_KOMMENTAR_2026-12-09]] |
+| Tor 10/12 | 12 / 0 / 3 | 🔴 Bliv hjemme | 20:30 | 🚗 | [[AI_KOMMENTAR_2026-12-10]] |
+| Fre 11/12 | 12 / 0 / 0 | 🔴 Bliv hjemme | 21:00 | 🚗 | [[AI_KOMMENTAR_2026-12-11]] |
 
 **Fast anbefalingsregel:** B50+A25 ≥70 = 🟢 Kør; 60–69,99 = 🟡 Afvent; <60 = 🔴 Bliv hjemme. W32 og P32 påvirker ikke anbefalingen.
 
 ## 🏆 2. BEDSTE TIDSPUNKT
 
-**Bedste dag:** Fredag 04/12/2026  
+**Bedste dag:** Lørdag 05/12/2026  
 **B50+A25:** 100 point  
 **Anbefaling:** 🟢 KØR
 
@@ -32,7 +32,7 @@
 
 | Parameter | Seneste 72 timer | Næste 48 timer | Vurdering |
 |---|---|---|---|
-| Vind | SV, 1.2–11.8 m/s | SV, 1.8–5.8 m/s | [[AI_VEJR_VIND]] |
-| Bølger | 0.5–2.6 m | 0.5–1.3 m | [[AI_VEJR_BOELGER]] |
-| Strøm | nordgående, middel +0.04 m/s | svag/neutral, middel +0.02 m/s | [[AI_VEJR_STROEM]] |
-| NW-påvirkning | middel 0.14, max 0.26 | middel 0.16, max 0.44 | [[AI_VEJR_NW]] |
+| Vind | V, 1.1–11.4 m/s | V, 0.2–4.6 m/s | [[AI_VEJR_VIND]] |
+| Bølger | 0.5–2.5 m | 0.5–1.1 m | [[AI_VEJR_BOELGER]] |
+| Strøm | nordgående, middel +0.02 m/s | svag/neutral, middel +0.01 m/s | [[AI_VEJR_STROEM]] |
+| NW-påvirkning | middel 0.15, max 0.26 | middel 0.19, max 0.40 | [[AI_VEJR_NW]] |
