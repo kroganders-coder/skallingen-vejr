@@ -1,27 +1,27 @@
 # 🌊 RAVPROGNOSE – SKALLINGEN
 
 **Rapportversion:** 1.2  
-**Opdateret:** 17/12/2026 kl. 21:04  
+**Opdateret:** 18/12/2026 kl. 10:33  
 **Jagtvindue:** 18:00–02:00
 
 ## 📊 1. PROGNOSE
 
 | Dato | Score / W32 / P32 | Anbefaling | Lavvande | Access | Kommentar |
 |---|---:|---|---:|:---:|---|
-| Tor 17/12 | 36 / 30 / 36 | 🔴 Bliv hjemme | 01:15 | 🚗 | [[AI_KOMMENTAR_2026-12-17]] |
-| Fre 18/12 | 59 / 50 / 59 | 🔴 Bliv hjemme | 02:00 | 🚗 | [[AI_KOMMENTAR_2026-12-18]] |
-| Lør 19/12 | 67 / 56 / 67 | 🟡 Afvent | 02:00 | 🚗 | [[AI_KOMMENTAR_2026-12-19]] |
-| Søn 20/12 | 76 / 64 / 76 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-20]] |
-| Man 21/12 | 82 / 69 / 82 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-21]] |
-| Tir 22/12 | 52 / 44 / 52 | 🔴 Bliv hjemme | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-22]] |
-| Ons 23/12 | 43 / 18 / 43 | 🔴 Bliv hjemme | 19:00 | 🚗 | [[AI_KOMMENTAR_2026-12-23]] |
+| Fre 18/12 | 62 / 53 / 62 | 🟡 Afvent | 02:00 | 🚗 | [[AI_KOMMENTAR_2026-12-18]] |
+| Lør 19/12 | 62 / 53 / 62 | 🟡 Afvent | 02:00 | 🚗 | [[AI_KOMMENTAR_2026-12-19]] |
+| Søn 20/12 | 75 / 63 / 75 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-20]] |
+| Man 21/12 | 90 / 76 / 90 | 🟢 Kør | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-21]] |
+| Tir 22/12 | 67 / 56 / 67 | 🟡 Afvent | 18:00 | 🚗 | [[AI_KOMMENTAR_2026-12-22]] |
+| Ons 23/12 | 71 / 29 / 71 | 🟢 Kør | 19:00 | 🚗 | [[AI_KOMMENTAR_2026-12-23]] |
+| Tor 24/12 | 48 / 20 / 48 | 🔴 Bliv hjemme | 19:45 | 🚗 | [[AI_KOMMENTAR_2026-12-24]] |
 
 **Fast anbefalingsregel:** B50+A25 ≥70 = 🟢 Kør; 60–69,99 = 🟡 Afvent; <60 = 🔴 Bliv hjemme. W32 og P32 påvirker ikke anbefalingen.
 
 ## 🏆 2. BEDSTE TIDSPUNKT
 
 **Bedste dag:** Mandag 21/12/2026  
-**B50+A25:** 82 point  
+**B50+A25:** 90 point  
 **Anbefaling:** 🟢 KØR
 
 **Bedste tidsrum:** [[AI_BEDSTE_TIDSRUM]]
@@ -32,7 +32,7 @@
 
 | Parameter | Seneste 72 timer | Næste 48 timer | Vurdering |
 |---|---|---|---|
-| Vind | SV, 0.4–12.6 m/s | SØ, 4.4–6.9 m/s | [[AI_VEJR_VIND]] |
-| Bølger | 1.1–2.5 m | 1.2–1.6 m | [[AI_VEJR_BOELGER]] |
-| Strøm | nordgående, middel +0.07 m/s | nordgående, middel +0.07 m/s | [[AI_VEJR_STROEM]] |
-| NW-påvirkning | middel 0.04, max 0.12 | middel 0.00, max 0.08 | [[AI_VEJR_NW]] |
+| Vind | SV, 2.2–12.6 m/s | SØ, 3.1–7.2 m/s | [[AI_VEJR_VIND]] |
+| Bølger | 1.1–2.5 m | 0.9–1.6 m | [[AI_VEJR_BOELGER]] |
+| Strøm | nordgående, middel +0.06 m/s | nordgående, middel +0.08 m/s | [[AI_VEJR_STROEM]] |
+| NW-påvirkning | middel 0.03, max 0.12 | middel 0.00, max 0.00 | [[AI_VEJR_NW]] |
